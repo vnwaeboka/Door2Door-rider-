@@ -1,0 +1,49 @@
+:root {
+  --primary-color: #fff;
+}
+
+.main {
+  display: flex;
+  height: 100%;
+}
+
+.ride-body {
+  width: 100vw;
+  align-items: center;
+}
+
+.aside {
+  background-color: #304cdc;
+  width: 271px;
+  padding-top: 20px;
+
+  .logoHere {
+    color: #a2a2a2;
+    padding: 8px 24px;
+    border: 1px solid;
+    background-color: #ebe7e7;
+    width: 180px;
+    margin: auto;
+    border-radius: 10px;
+  }
+
+  .board,
+  .ride,
+  .manage-delivery {
+    color: #fff;
+    margin-top: 20px;
+    margin-left: 20px;
+  }
+
+  .admin {
+    margin-top: 400px;
+    margin-left: 20px;
+  }
+  .adm {
+    margin-left: 40px;
+    font-weight: 300;
+  }
+  .admin img {
+    margin-right: 10px;
+  }
+}

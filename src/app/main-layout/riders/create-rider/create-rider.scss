@@ -1,0 +1,60 @@
+.ctn {
+  margin: 90px 220px;
+
+  .PI {
+    color: #505050;
+  }
+  .size1 {
+    font-size: 16px;
+    font-weight: 400;
+  }
+  .size2 {
+    font-size: 12px;
+    font-weight: 400;
+    color: #505050;
+  }
+
+  .form-control {
+    border-radius: 0.75rem;
+    box-shadow: none;
+  }
+
+  .form-control:focus {
+    outline: none;
+    box-shadow: 0 0 0 0.1rem rgba(0, 123, 255, 0.25);
+  }
+
+  .form-control,
+  .form-select {
+    border-radius: 0.75rem;
+    box-shadow: none;
+  }
+
+  .form-control:focus,
+  .form-select:focus {
+    outline: none;
+    box-shadow: 0 0 0 0.1rem rgba(0, 123, 255, 0.25);
+  }
+
+  .form2 {
+    margin-bottom: 320px;
+  }
+}
+.button-container {
+  margin-left: 70%;
+  margin-bottom: 2%;
+
+  .footerbtn1,
+  .footerbtn2 {
+    border-radius: 20px;
+    font-size: 15px;
+  }
+  .footerbtn1 {
+    border: 1px solid;
+    color: black;
+  }
+  .footerbtn1:hover {
+    background-color: #304cdc;
+    color: white;
+  }
+}

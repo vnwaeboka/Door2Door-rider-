@@ -1,0 +1,418 @@
+<section>
+  <section class="container w-100 m-2">
+    <div class="mb-5">
+      <h1 class="fw-bold fs-2 mt-3">Riders</h1>
+      <p class="text-muted mb-0">View all your riders and details.</p>
+    </div>
+
+    <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-3">
+      <div class="d-flex align-items-center gap-2">
+        <input
+          type="text"
+          class="form-control"
+          placeholder="Search, name"
+          style="max-width: 250px"
+        />
+        <button class="btn btn-outline-secondary text-nowrap">
+          <i class="bi bi-filter"></i> Filter by:
+        </button>
+        <select class="form-select" style="width: 180px">
+          <option class="">Available riders</option>
+          <option>In transit riders</option>
+        </select>
+      </div>
+
+      <div class="dropdown">
+        <button
+          class="btn btn-primary dropdown-toggle"
+          type="button"
+          data-bs-toggle="dropdown"
+          aria-expanded="false"
+        >
+          <i class="bi bi-plus-circle"></i>Add new rider
+        </button>
+        <ul class="dropdown-menu">
+          <li>
+            <a class="dropdown-item" href="#"><img src="icons/addPerson.svg" /> Single User</a>
+          </li>
+          <hr />
+          <li>
+            <a class="dropdown-item" href="#"
+              ><img src="icons/addPost.svg" /> Add via bulk upload</a
+            >
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="table-responsive bg-white rounded shadow-sm">
+      <table class="table table-hover align-middle table-light">
+        <thead class="">
+          <tr>
+            <th scope="col"></th>
+            <th scope="col">Full name (First / last)</th>
+            <th scope="col">Phone Number</th>
+            <th scope="col">Email Address</th>
+            <th scope="col">Status</th>
+            <th scope="col"></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="">
+            <th scope="row"><input type="checkbox" /></th>
+            <td><span class="initials">OK</span> Ola Koka</td>
+            <td class="num">080 6348 734</td>
+            <td>Olakoka@example.com</td>
+            <td><span class="badge available">● Available</span></td>
+            <td>
+              <div class="dropdown">
+                <i
+                  class="bi bi-three-dots-vertical"
+                  id="dropdownMenuButton"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                  style="cursor: pointer; font-size: 1.5rem"
+                ></i>
+
+                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownMenuButton">
+                  <li>
+                    <a class="dropdown-item" href="#"
+                      ><img src="icons/viewDetails.svg" /> Details</a
+                    >
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="#"><img src="icons/edit.svg" /> Edit</a>
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="#"
+                      ><img src="icons/deactivate.svg" /> Deactivate riders</a
+                    >
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="#"
+                      ><img src="icons/delete.svg" /> Delete Account</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </td>
+          </tr>
+
+          <tr>
+            <th scope="row"><input type="checkbox" /></th>
+            <td><span class="initials text-succe">SO</span> Steven Obinna</td>
+            <td class="num">080 6348 734</td>
+            <td>Stevenobinna@example.com</td>
+            <td><span class="badge transit">● In transit</span></td>
+            <td>
+              <div class="dropdown">
+                <i
+                  class="bi bi-three-dots-vertical"
+                  id="dropdownMenuButton"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                  style="cursor: pointer; font-size: 1.5rem"
+                ></i>
+
+                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownMenuButton">
+                  <li>
+                    <a class="dropdown-item" href="#"
+                      ><img src="icons/viewDetails.svg" /> Details</a
+                    >
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="#"><img src="icons/edit.svg" /> Edit</a>
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="#"
+                      ><img src="icons/deactivate.svg" /> Deactivate riders</a
+                    >
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="#"
+                      ><img src="icons/delete.svg" /> Delete Account</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </td>
+          </tr>
+
+          <tr>
+            <th scope="row"><input type="checkbox" /></th>
+            <td><span class="initials">OJ</span> Olu Johnson</td>
+            <td class="num">080 6348 734</td>
+            <td>johnsonolu@example.com</td>
+            <td><span class="badge available">● Available</span></td>
+            <td>
+              <div class="dropdown">
+                <i
+                  class="bi bi-three-dots-vertical"
+                  id="dropdownMenuButton"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                  style="cursor: pointer; font-size: 1.5rem"
+                ></i>
+
+                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownMenuButton">
+                  <li>
+                    <a class="dropdown-item" href="#"
+                      ><img src="icons/viewDetails.svg" /> Details</a
+                    >
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="#"><img src="icons/edit.svg" /> Edit</a>
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="#"
+                      ><img src="icons/deactivate.svg" /> Deactivate riders</a
+                    >
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="#"
+                      ><img src="icons/delete.svg" /> Delete Account</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </td>
+          </tr>
+
+          <tr>
+            <th scope="row"><input type="checkbox" /></th>
+            <td><span class="initials">OA</span> Okon Akpan</td>
+            <td class="num">080 6348 734</td>
+            <td>Okpan1899@example.com</td>
+            <td><span class="badge transit">● In transit</span></td>
+            <td>
+              <div class="dropdown">
+                <i
+                  class="bi bi-three-dots-vertical"
+                  id="dropdownMenuButton"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                  style="cursor: pointer; font-size: 1.5rem"
+                ></i>
+
+                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownMenuButton">
+                  <li>
+                    <a class="dropdown-item" href="#"
+                      ><img src="icons/viewDetails.svg" /> Details</a
+                    >
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="#"><img src="icons/edit.svg" /> Edit</a>
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="#"
+                      ><img src="icons/deactivate.svg" /> Deactivate riders</a
+                    >
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="#"
+                      ><img src="icons/delete.svg" /> Delete Account</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </td>
+          </tr>
+
+          <tr>
+            <th scope="row"><input type="checkbox" /></th>
+            <td><span class="initials">SO</span> Samuel Odinaka</td>
+            <td class="num">080 6348 734</td>
+            <td>983samuelodinaka@example.com</td>
+            <td><span class="badge available">● Available</span></td>
+            <td>
+              <div class="dropdown">
+                <i
+                  class="bi bi-three-dots-vertical"
+                  id="dropdownMenuButton"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                  style="cursor: pointer; font-size: 1.5rem"
+                ></i>
+
+                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownMenuButton">
+                  <li>
+                    <a class="dropdown-item" href="#"
+                      ><img src="icons/viewDetails.svg" /> Details</a
+                    >
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="#"><img src="icons/edit.svg" /> Edit</a>
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="#"
+                      ><img src="icons/deactivate.svg" /> Deactivate riders</a
+                    >
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="#"
+                      ><img src="icons/delete.svg" /> Delete Account</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </td>
+          </tr>
+
+          <tr>
+            <th scope="row"><input type="checkbox" /></th>
+
+            <td><span class="initials">OO</span> Obafola Odun</td>
+            <td class="num">080 6348 734</td>
+            <td>obafolaodun@example.com</td>
+            <td><span class="badge transit">● In transit</span></td>
+            <td>
+              <div class="dropdown">
+                <i
+                  class="bi bi-three-dots-vertical"
+                  id="dropdownMenuButton"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                  style="cursor: pointer; font-size: 1.5rem"
+                ></i>
+
+                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownMenuButton">
+                  <li>
+                    <a class="dropdown-item" href="#"
+                      ><img src="icons/viewDetails.svg" /> Details</a
+                    >
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="#"><img src="icons/edit.svg" /> Edit</a>
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="#"
+                      ><img src="icons/deactivate.svg" /> Deactivate riders</a
+                    >
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="#"
+                      ><img src="icons/delete.svg" /> Delete Account</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </td>
+          </tr>
+
+          <tr>
+            <th scope="row"><input type="checkbox" /></th>
+            <td><span class="initials">TA</span> Tolu Adesina</td>
+            <td class="num">080 6348 734</td>
+            <td>tolu12adesina@example.com</td>
+            <td><span class="badge transit">● In transit</span></td>
+            <td>
+              <div class="dropdown">
+                <i
+                  class="bi bi-three-dots-vertical"
+                  id="dropdownMenuButton"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                  style="cursor: pointer; font-size: 1.5rem"
+                ></i>
+
+                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownMenuButton">
+                  <li>
+                    <a class="dropdown-item" href="#"
+                      ><img src="icons/viewDetails.svg" /> Details</a
+                    >
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="#"><img src="icons/edit.svg" /> Edit</a>
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="#"
+                      ><img src="icons/deactivate.svg" /> Deactivate riders</a
+                    >
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="#"
+                      ><img src="icons/delete.svg" /> Delete Account</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </td>
+          </tr>
+
+          <tr>
+            <th scope="row"><input type="checkbox" /></th>
+            <td><span class="initials">DT</span> David Tosin</td>
+            <td class="num">080 6348 734</td>
+            <td>tosindavid001@example.com</td>
+            <td><span class="badge available">● Available</span></td>
+            <td>
+              <div class="dropdown">
+                <i
+                  class="bi bi-three-dots-vertical"
+                  id="dropdownMenuButton"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                  style="cursor: pointer; font-size: 1.5rem"
+                ></i>
+
+                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownMenuButton">
+                  <li>
+                    <a class="dropdown-item" href="#"
+                      ><img src="icons/viewDetails.svg" /> Details</a
+                    >
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="#"><img src="icons/edit.svg" /> Edit</a>
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="#"
+                      ><img src="icons/deactivate.svg" /> Deactivate riders</a
+                    >
+                  </li>
+                  <hr />
+                  <li>
+                    <a class="dropdown-item" href="#"
+                      ><img src="icons/delete.svg" /> Delete Account</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="d-flex justify-content-between align-items-center mt-3">
+      <button class="btn btn-outline-secondary btn-sm">Previous</button>
+      <small class="text-muted">Page 1 of 10</small>
+      <button class="btn btn-outline-secondary btn-sm">Next</button>
+    </div>
+  </section>
+</section>
+<section class="create-rider-body">
+  <router-outlet></router-outlet>
+</section>

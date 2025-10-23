@@ -1,0 +1,60 @@
+.container .badge.bg-success-light {
+  background-color: #e9f9ef;
+  color: #198754;
+  font-weight: 500;
+}
+
+.badge.bg-primary-light {
+  background-color: #eff8ff;
+  color: #0d6efd;
+  font-weight: 500;
+}
+
+.initials {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background-color: #f5f0ff;
+  color: #4a4ad9;
+  font-weight: 600;
+  margin-right: 8px;
+  font-size: 0.9rem;
+}
+
+td {
+  color: #3c3c3c;
+
+  .num {
+    color: #131313;
+  }
+
+  .badge {
+    border-radius: 15px;
+  }
+
+  .available {
+    background-color: #e6fff4;
+    color: #248c5f;
+  }
+}
+.transit {
+  background-color: #eff8ff;
+  color: #175cd3;
+}
+
+.dropdown-menu {
+  border-radius: 12px;
+  padding: 0.5rem;
+}
+
+.dropdown-item:hover {
+  background-color: #f8f9fa;
+}
+
+.btn-primary {
+  background-color: #2f80ed;
+  border: none;
+}

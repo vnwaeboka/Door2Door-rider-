@@ -1,0 +1,119 @@
+<section class="ctn">
+  <div><h4 class="mb-5">Add rider</h4></div>
+  <h5 class="PI">Personal Info.</h5>
+  <div class="d-flex">
+    <img src="/public/icons/profilepic.svg" alt="pic" />
+    <div>
+      <p class="size1 mb-0">300px X 300px Minimum</p>
+      <p class="size2 py-0 my-0">Jpeg or PNG. Max file size 4mb.</p>
+    </div>
+  </div>
+
+  <div class="container my-5">
+    <form>
+      <div class="row mb-3">
+        <div class="col-md-6 mb-3">
+          <label for="firstName" class="form-label fw-semibold">First name</label>
+          <input
+            type="text"
+            id="firstName"
+            class="form-control bg-light border-0 py-3"
+            placeholder="First name"
+          />
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label for="lastName" class="form-label fw-semibold">Last name</label>
+          <input
+            type="text"
+            id="lastName"
+            class="form-control bg-light border-0 py-3"
+            placeholder="Last name"
+          />
+        </div>
+      </div>
+
+      <div class="row mb-3">
+        <div class="col-md-6 mb-3">
+          <label for="phone" class="form-label fw-semibold">Phone number</label>
+          <input
+            type="text"
+            id="phone"
+            class="form-control bg-light border-0 py-3"
+            placeholder="Phone number"
+          />
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label for="email" class="form-label fw-semibold">Email (optional)</label>
+          <input
+            type="email"
+            id="email"
+            class="form-control bg-light border-0 py-3"
+            placeholder="Email address"
+          />
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <div class="container my-4">
+    <h5 class="fw-semibold mb-3">Address Info.</h5>
+
+    <form class="form2">
+      <div class="row mb-3">
+        <div class="col-md-6 mb-3">
+          <label for="address" class="form-label fw-semibold">Address</label>
+          <input
+            type="text"
+            id="address"
+            class="form-control bg-light border-0 py-3"
+            placeholder="Enter address"
+          />
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label for="city" class="form-label fw-semibold">City</label>
+          <select id="city" class="form-select bg-light border-0 py-3">
+            <option selected>Ikeja</option>
+            <option>Surulere</option>
+            <option>Yaba</option>
+            <option>Ikorodu</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label for="lga" class="form-label fw-semibold">LGA</label>
+          <select id="lga" class="form-select bg-light border-1 py-3">
+            <option selected>Ketu LGA</option>
+            <option>Ikorodu LGA</option>
+            <option>Alimosho LGA</option>
+            <option>Oshodi-Isolo LGA</option>
+          </select>
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label for="state" class="form-label fw-semibold">State</label>
+          <select id="state" class="form-select bg-light border-1 py-3">
+            <option selected>Lagos State</option>
+            <option>Ogun State</option>
+            <option>Oyo State</option>
+          </select>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
+<hr />
+<div class="button-container">
+  <div class="btn-c">
+    <button type="button" class="footerbtn1 btn me-2">Cancel</button>
+    <button type="button" class="footerbtn2 btn btn-primary">Add Rider</button>
+  </div>
+</div>
+
+<section>
+  <router-outlet></router-outlet>
+</section>

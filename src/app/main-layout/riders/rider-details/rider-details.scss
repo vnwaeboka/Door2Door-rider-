@@ -1,0 +1,21 @@
+.parent {
+  margin: 90px 220px;
+}
+.button-container {
+  margin-left: 70%;
+  margin-bottom: 2%;
+
+  .footerbtn3,
+  .footerbtn4 {
+    border-radius: 20px;
+    font-size: 15px;
+  }
+  .footerbtn3 {
+    border: 1px solid;
+    color: black;
+  }
+  .footerbtn3:hover {
+    background-color: #304cdc;
+    color: white;
+  }
+}
